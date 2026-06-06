@@ -91,40 +91,6 @@ class Jeevanantham:
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
 ---
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<!-- Stats card — will populate once repos grow -->
-<img src="https://github-readme-stats.vercel.app/api?username=JEEVANANTHAM18&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&border_radius=10&hide=contribs&rank_icon=github" height="160"/>
-&nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JEEVANANTHAM18&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9&langs_count=6&border_radius=10" height="160"/>
-
-</div>
-
-<br/>
-
-<!-- ALWAYS-VISIBLE stats built with badges — never blank -->
-<div align="center">
-
-| 📁 Repos | 🌐 Internships | 🏛️ Design Patents | 🧠 ML Projects | ⚡ IoT Projects |
-|:---:|:---:|:---:|:---:|:---:|
-| **4** | **2** | **2 ✅** | **2** | **3** |
-
-</div>
-
----
-
-## 🏆 Trophies & Achievements
-
-<div align="center">
-
-<!-- Trophy card from vercel — shows once account has activity -->
-<img src="https://github-profile-trophy.vercel.app/?username=JEEVANANTHAM18&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=4"/>
-
-</div>
-
 <br/>
 
 <!-- ALWAYS-VISIBLE custom trophy wall using badges — never blank -->
@@ -308,8 +274,8 @@ class Jeevanantham:
 
 [![Email](https://img.shields.io/badge/Email-jeevanantham.s2551981%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:jeevanantham.s2551981@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-jeevanantham--s-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jeevanantham-s-5a24ab289)
-[![GitHub](https://img.shields.io/badge/GitHub-S--Jeevanantham-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/S-Jeevanantham)
-[Location](https://img.shields.io/badge/Location-Chennai%2C%20Tamil%20Nadu%2C%20India-38BDAE?style=flat-square&logo=googlemaps&logoColor=white)](https://maps.google.com/?q=Chennai,India)
+[![GitHub](https://img.shields.io/badge/GitHub-S-Jeevanantham-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/S-Jeevanantham)
+[![Location](https://img.shields.io/badge/Location-Chennai%2C%20Tamil%20Nadu%2C%20India-38BDAE?style=flat-square&logo=googlemaps&logoColor=white)](https://maps.google.com/?q=Chennai,India)
 
 </div>
 
