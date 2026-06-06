@@ -109,16 +109,6 @@ class Jeevanantham:
 
 ---
 
-## 📈 Activity Graph
-
-<div align="center">
-
-> 🚀 **Contributions growing day by day** — Every commit is a step forward!
-
-[![Jeevanantham's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=JEEVANANTHAM18&theme=tokyo-night&bg_color=0d1117&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
-</div>
-
 ---
 
 ## 📜 Registered Design Patents — Govt. of India
