@@ -96,12 +96,48 @@ class Jeevanantham:
 
 <div align="center">
 
-<a href="https://github.com/JEEVANANTHAM18">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=JEEVANANTHAM18&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&border_radius=10"/>
-</a>
-<a href="https://github.com/JEEVANANTHAM18">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JEEVANANTHAM18&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9&langs_count=8&border_radius=10"/>
-</a>
+<!-- Stats card — will populate once repos grow -->
+<img src="https://github-readme-stats.vercel.app/api?username=JEEVANANTHAM18&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&border_radius=10&hide=contribs&rank_icon=github" height="160"/>
+&nbsp;
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JEEVANANTHAM18&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9&langs_count=6&border_radius=10" height="160"/>
+
+</div>
+
+<br/>
+
+<!-- ALWAYS-VISIBLE stats built with badges — never blank -->
+<div align="center">
+
+| 📁 Repos | 🌐 Internships | 🏛️ Design Patents | 🧠 ML Projects | ⚡ IoT Projects |
+|:---:|:---:|:---:|:---:|:---:|
+| **4** | **2** | **2 ✅** | **2** | **3** |
+
+</div>
+
+---
+
+## 🏆 Trophies & Achievements
+
+<div align="center">
+
+<!-- Trophy card from vercel — shows once account has activity -->
+<img src="https://github-profile-trophy.vercel.app/?username=JEEVANANTHAM18&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=4"/>
+
+</div>
+
+<br/>
+
+<!-- ALWAYS-VISIBLE custom trophy wall using badges — never blank -->
+<div align="center">
+
+![Inventor](https://img.shields.io/badge/🏛️_Registered_Inventor-Govt._of_India-70a5fd?style=for-the-badge)
+![Patent1](https://img.shields.io/badge/💊_Design_Patent-469737--001_✅-38bdae?style=for-the-badge)
+![Patent2](https://img.shields.io/badge/🐾_Design_Patent-470439--001_✅-38bdae?style=for-the-badge)
+
+![Cisco](https://img.shields.io/badge/🌐_Cisco_Internship-Networking_&_Security-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+![AICTE](https://img.shields.io/badge/🤖_AICTE_Internship-AI_&_Data_Analytics-bf91f3?style=for-the-badge)
+![IoT](https://img.shields.io/badge/⚡_IoT_Builder-3_Projects-FF6F00?style=for-the-badge&logo=raspberrypi&logoColor=white)
+![ML](https://img.shields.io/badge/🧠_ML_Engineer-Sklearn_·_Pandas-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 
 </div>
 
@@ -114,16 +150,6 @@ class Jeevanantham:
 > 🚀 **Contributions growing day by day** — Every commit is a step forward!
 
 [![Jeevanantham's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=JEEVANANTHAM18&theme=tokyo-night&bg_color=0d1117&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
-</div>
-
----
-
-## 🏆 Trophy Wall
-
-<div align="center">
-
-[![Trophy](https://github-profile-trophy.vercel.app/?username=JEEVANANTHAM18&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=4)](https://github.com/ryo-ma/github-profile-trophy)
 
 </div>
 
@@ -156,7 +182,7 @@ class Jeevanantham:
 └─────────────────────────────────────┘
 ```
 
-![Patent Badge](https://img.shields.io/badge/Design%20Patent-469737--001-70a5fd?style=for-the-badge&logo=gov.uk&logoColor=white)
+![Patent Badge](https://img.shields.io/badge/Design%20Patent-469737--001-70a5fd?style=for-the-badge&logoColor=white)
 ![Granted](https://img.shields.io/badge/Status-GRANTED%20✓-38bdae?style=for-the-badge)
 
 </td>
@@ -181,7 +207,7 @@ class Jeevanantham:
 └─────────────────────────────────────┘
 ```
 
-![Patent Badge](https://img.shields.io/badge/Design%20Patent-470439--001-bf91f3?style=for-the-badge&logo=gov.uk&logoColor=white)
+![Patent Badge](https://img.shields.io/badge/Design%20Patent-470439--001-bf91f3?style=for-the-badge&logoColor=white)
 ![Granted](https://img.shields.io/badge/Status-GRANTED%20✓-38bdae?style=for-the-badge)
 
 </td>
@@ -226,10 +252,10 @@ class Jeevanantham:
 
 | 🗂️ Project | 🛠️ Stack | ✨ Highlights |
 |:---|:---|:---|
-| [**Fault Identification in Overhead Transmission Lines**](https://github.com/JEEVANANTHAM18/Fault-Identification-in-Overhead-Transmission-Line) | `IoT` `Sensors` `Embedded Systems` `Python` | IoT-enabled real-time fault detection with relay-based isolation & remote monitoring. Analysed abnormal voltage/current patterns via sensor data acquisition. Jan 2026–Present |
-| [**Network Simulation & Validation Tool**](https://github.com/JEEVANANTHAM18/Network-Simulation-and-Validation-Tool) | `Python` `Multithreading` `Cisco Packet Tracer` `OSPF` | Simulates routers & switches with neighbor discovery, MTU validation, and fault injection. Generates neighbor tables & validation logs. Jul–Sep 2025 |
-| [**EV Vehicle Charge Demand**](https://github.com/JEEVANANTHAM18/EV_Vehicle_Charge_Demand) | `Python` `Pandas` `Matplotlib` `Scikit-learn` | Predictive analysis of EV charging demand patterns using ML models and data visualisation. |
-| [**Diabetes Prediction**](https://github.com/JEEVANANTHAM18/Diabetes-Prediction) | `Python` `Scikit-learn` `Pandas` `ML` | Machine learning model to predict diabetes risk using clinical dataset features and classification algorithms. |
+| [**Fault Identification in Overhead Transmission Lines**](https://github.com/JEEVANANTHAM18/Fault-Identification-in-Overhead-Transmission-Line) | `IoT` `Sensors` `Embedded Systems` `Python` | IoT-enabled real-time fault detection with relay-based isolation & remote monitoring. Jan 2026–Present |
+| [**Network Simulation & Validation Tool**](https://github.com/JEEVANANTHAM18/Network-Simulation-and-Validation-Tool) | `Python` `Multithreading` `Cisco Packet Tracer` `OSPF` | Simulates routers & switches with neighbor discovery, MTU validation, and fault injection. Jul–Sep 2025 |
+| [**EV Vehicle Charge Demand**](https://github.com/JEEVANANTHAM18/EV_Vehicle_Charge_Demand) | `Python` `Pandas` `Matplotlib` `Scikit-learn` | Predictive ML analysis of EV charging demand patterns using data visualisation. |
+| [**Diabetes Prediction**](https://github.com/JEEVANANTHAM18/Diabetes-Prediction) | `Python` `Scikit-learn` `Pandas` `ML` | ML model to predict diabetes risk using clinical dataset features and classification algorithms. |
 
 </div>
 
@@ -281,6 +307,7 @@ class Jeevanantham:
 <div align="center">
 
 [![Email](https://img.shields.io/badge/Email-jeevanantham.s2551981%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:jeevanantham.s2551981@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-jeevanantham--s-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jeevanantham-s-5a24ab289)
 [![GitHub](https://img.shields.io/badge/GitHub-JEEVANANTHAM18-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/JEEVANANTHAM18)
 [![Location](https://img.shields.io/badge/Location-Chennai%2C%20Tamil%20Nadu%2C%20India-38BDAE?style=flat-square&logo=googlemaps&logoColor=white)](https://maps.google.com/?q=Chennai,India)
 
